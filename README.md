@@ -4,6 +4,9 @@ A standalone, zero-dependency C# WinForms component that shows **both files and 
 
 Targets **.NET 10** (`net10.0-windows`) on Windows. No NuGet packages, no external dependencies — just the Windows COM `IFileOpenDialog` API via P/Invoke and COM interop.
 
+I couldn't find anything recent that could do this. I know a lot of people would love to have this function, so they don't have to make two separate dialog boxes, one for files and one for folders.
+This is somewhat easy in c++, but finding something recently made that was close to this was hard to find. 
+
 ## What it does
 
 - Select **single folders, multiple folders, files, or any Ctrl-clicked mix** of files and folders — the standard `OpenFileDialog` can't do mixed file+folder multi-select; this can, via `IFolderView2.GetSelection`.
