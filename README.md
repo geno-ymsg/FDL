@@ -1,8 +1,18 @@
 # FDL — File & Folder Dialog
 
+[![NuGet](https://img.shields.io/badge/NuGet-FDL%201.0.0-004880?logo=nuget)](https://www.nuget.org/packages/FDL)
+
 A standalone, zero-dependency C# WinForms component that shows **both files and folders** in one standard Windows file picker, with a custom **Select** button replacing the default **Open** button. Includes a small demo app that collects selected paths into a list.
 
 Targets **.NET 10** (`net10.0-windows`) on Windows. No NuGet packages, no external dependencies — just the Windows COM `IFileOpenDialog` API via P/Invoke and COM interop.
+
+## Install
+
+```
+dotnet add package FDL
+```
+
+Or search for `FDL` in Visual Studio's NuGet Package Manager.
 
 I couldn't find anything recent that could do this. I know a lot of people would love to have this function, so they don't have to make two separate dialog boxes, one for files and one for folders.
 This is somewhat easy in c++, but finding something recently made that was close to this was hard to find. 
