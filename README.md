@@ -4,8 +4,6 @@
 
 A standalone, zero-dependency C# WinForms component that shows **both files and folders** in one standard Windows file picker, with a custom **Select** button replacing the default **Open** button. Includes a small demo app that collects selected paths into a list.
 
-![FDL dialog showing files and folders in one picker](https://raw.githubusercontent.com/geno-ymsg/FDL/main/docs/dialog.png)
-
 Targets **.NET 10** (`net10.0-windows`) on Windows. No NuGet packages, no external dependencies — just the Windows COM `IFileOpenDialog` API via P/Invoke and COM interop.
 
 ## Install
