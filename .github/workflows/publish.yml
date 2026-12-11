@@ -1,0 +1,34 @@
+name: publish
+
+# Publishes the FDL NuGet package when a v* tag is pushed (or manually).
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: windows-latest
+    permissions:
+      contents: read
+      id-token: write # required for GitHub OIDC token issuance
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Pack
+        run: dotnet pack -c Release --nologo
+
+      - name: NuGet login (OIDC -> temp API key)
+        uses: NuGet/login@v1
+        id: login
+        with:
+          user: geno-ymsg # your nuget.org profile name, not email
+
+      - name: Push
+        shell: bash
+        run: dotnet nuget push bin/Release/FDL.*.nupkg --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --source https://api.nuget.org/v3/index.json --skip-duplicate
