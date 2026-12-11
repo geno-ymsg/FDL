@@ -9,3 +9,4 @@ obj/
 
 # Misc
 *.log
+mcp_servers.json
