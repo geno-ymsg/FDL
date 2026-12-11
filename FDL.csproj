@@ -8,4 +8,22 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <PackageId>FDL</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>geno-ymsg</Authors>
+    <Description>Native file AND folder picker dialog for WinForms — combined file+folder selection in a single dialog, zero third-party dependencies.</Description>
+    <PackageTags>winforms;csharp;dotnet;dotnet-windows;file-dialog;folder-picker;file-picker;dialog;windows</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/geno-ymsg/FDL</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/geno-ymsg/FDL</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) 2026 geno-ymsg</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Pack="true" PackagePath="\" Include="README.md" />
+  </ItemGroup>
+
 </Project>
