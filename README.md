@@ -59,3 +59,6 @@ if (dialog.ShowDialog(this) == DialogResult.OK)
 | `ShowDialog(owner)` | Shows the dialog modally; returns `OK` or `Cancel` |
 
 See [FileFolderReference.md](FileFolderReference.md) for how the selection capture chain works (three fallback strategies) and the complete COM interface/GUID reference.
+## License
+
+[MIT](LICENSE) © 2026 ymsg-gtfo
